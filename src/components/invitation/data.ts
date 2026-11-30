@@ -96,7 +96,7 @@ export const invitation = {
         ladies: "Traditional Gharchola, \nBandhni/ Festive Ethnic Grace",
         gents: "Ethno-Formal Kurta Sets\nwith Koti (Modi jackets)",
       },
-      bgVideo: "https://q7pv2gthbvkjs86k.public.blob.vercel-storage.com/templates/wedding/karan-weds-bhoomi/ganeshji.mp4",
+      bgVideo: "https://media.dreamsinvite.com/client/templates/wedding/karan-weds-bhoomi/ganeshji.mp4",
       titleColor: "#AD024A",
       textColor: "#AD024A",
       accentColor: "#AD024A",
@@ -115,7 +115,7 @@ export const invitation = {
       attireDetails: {
         all: "Modern Indo-Western silhouettes\n for an evening of rings,\n music and dance",
       },
-      bgVideo: "https://q7pv2gthbvkjs86k.public.blob.vercel-storage.com/templates/wedding/karan-weds-bhoomi/WhatsApp_Video_2026-10-10_at_5.45.54_PM__1___1_.mp4",
+      bgVideo: "https://media.dreamsinvite.com/client/templates/wedding/karan-weds-bhoomi/WhatsApp_Video_2026-10-10_at_5.45.54_PM__1___1_.mp4",
       theme: "dark",
       topPadding: "pt-[5px] sm:pt-[20px]",
     },
@@ -132,7 +132,7 @@ export const invitation = {
       attireDetails: {
         all: "Breezy solid yellow festive casuals\n paired with your favourite sunglasses",
       },
-      bgVideo: "https://q7pv2gthbvkjs86k.public.blob.vercel-storage.com/templates/wedding/karan-weds-bhoomi/haldi.mp4",
+      bgVideo: "https://media.dreamsinvite.com/client/templates/wedding/karan-weds-bhoomi/haldi.mp4",
       topPadding: "pt-[100px] sm:pt-[110px]",
     },
     {
@@ -145,7 +145,7 @@ export const invitation = {
       address: "Discover Resorts, Karjat",
       mapUrl: "https://maps.google.com/?q=Sunset+Lawn+Discover+Resorts+Karjat",
       attireTitle: "",
-      bgVideo: "https://q7pv2gthbvkjs86k.public.blob.vercel-storage.com/templates/wedding/karan-weds-bhoomi/barat-1__1_.mp4",
+      bgVideo: "https://media.dreamsinvite.com/client/templates/wedding/karan-weds-bhoomi/barat-1__1_.mp4",
       topPadding: "pt-[40px] sm:pt-[50px]",
     },
     {
@@ -158,7 +158,7 @@ export const invitation = {
       address: "Discover Resorts, Karjat",
       mapUrl: "https://maps.google.com/?q=Centrum+Discover+Resorts+Karjat",
       attireTitle: "",
-      bgVideo: "https://q7pv2gthbvkjs86k.public.blob.vercel-storage.com/templates/wedding/karan-weds-bhoomi/WhatsApp%20Video%202026-10-08%20at%206.02.39%20AM%20%281%29.mp4",
+      bgVideo: "https://media.dreamsinvite.com/client/templates/wedding/karan-weds-bhoomi/WhatsApp_Video_2026-10-08_at_6.02.39_AM__1_.mp4",
       topPadding: "pt-[20px] sm:pt-[30px]",
     },
     {
@@ -174,7 +174,7 @@ export const invitation = {
       attireDetails: {
         all: "Grand Traditional Attire to honor the auspicious ceremony",
       },
-      bgVideo: "https://q7pv2gthbvkjs86k.public.blob.vercel-storage.com/templates/wedding/karan-weds-bhoomi/WhatsApp_Video_2026-10-10_at_6.17.36_PM__1___1_.mp4",
+      bgVideo: "https://media.dreamsinvite.com/client/templates/wedding/karan-weds-bhoomi/WhatsApp_Video_2026-10-10_at_6.17.36_PM__1___1_.mp4",
       theme: "dark",
       topPadding: "pt-[5px] sm:pt-[15px]",
     },

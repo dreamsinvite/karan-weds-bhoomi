@@ -37,27 +37,27 @@ const EVENT_META: Record<
   "rings-and-rhythm": {
     icon: Music,
     illustration:
-      "https://q7pv2gthbvkjs86k.public.blob.vercel-storage.com/templates/wedding/siddhant-weds-anissa/sangeet.png",
+      "https://media.dreamsinvite.com/demo/shared/images/sangeet.png",
   },
   "pithi-and-petals": {
     icon: Sun,
     illustration:
-      "https://q7pv2gthbvkjs86k.public.blob.vercel-storage.com/templates/wedding/siddhant-weds-anissa/carnival.png",
+      "https://media.dreamsinvite.com/demo/shared/images/carnival.png",
   },
   "band-baaja-baarat": {
     icon: Car,
     illustration:
-      "https://q7pv2gthbvkjs86k.public.blob.vercel-storage.com/templates/wedding/siddhant-weds-anissa/barat.png",
+      "https://media.dreamsinvite.com/demo/shared/images/barat.png",
   },
   "garlands-and-grace": {
     icon: HeartHandshake,
     illustration:
-      "https://q7pv2gthbvkjs86k.public.blob.vercel-storage.com/templates/wedding/karan-weds-bhoomi/Traditional.png",
+      "https://media.dreamsinvite.com/client/templates/wedding/karan-weds-bhoomi/Traditional.png",
   },
   "mangal-parinay": {
     icon: Flame,
     illustration:
-      "https://q7pv2gthbvkjs86k.public.blob.vercel-storage.com/templates/wedding/siddhant-weds-anissa/phere.png",
+      "https://media.dreamsinvite.com/demo/shared/images/phere.png",
   },
 };
 

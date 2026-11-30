@@ -24,8 +24,8 @@ import { MusicPlayer, type MusicPlayerHandle } from "./invitation/MusicPlayer";
 import { RainBackground } from "./invitation/RainBackground";
 
 const VIDEO_ASSETS = {
-  introGate: "https://q7pv2gthbvkjs86k.public.blob.vercel-storage.com/templates/wedding/karan-weds-bhoomi/bhoomi-weds-karan-start__1_.mp4",
-  heroSection: "https://q7pv2gthbvkjs86k.public.blob.vercel-storage.com/templates/wedding/karan-weds-bhoomi/karan-weds-bhoomi-hero__1_.mp4",
+  introGate: "https://media.dreamsinvite.com/client/templates/wedding/karan-weds-bhoomi/bhoomi-weds-karan-start__1_.mp4",
+  heroSection: "https://media.dreamsinvite.com/client/templates/wedding/karan-weds-bhoomi/karan-weds-bhoomi-hero__1_.mp4",
 };
 
 interface MainProps {
@@ -531,7 +531,7 @@ export default function Main({
               ref={footerRef}
               className="relative z-10 w-full min-h-[680px] sm:min-h-[720px] flex flex-col justify-between text-center overflow-hidden border-t border-[#B76E79]/20"
               style={{
-                backgroundImage: `url("https://q7pv2gthbvkjs86k.public.blob.vercel-storage.com/templates/wedding/karan-weds-bhoomi/footer.png")`,
+                backgroundImage: `url("https://media.dreamsinvite.com/client/templates/wedding/karan-weds-bhoomi/footer.png")`,
                 backgroundSize: "cover",
                 backgroundPosition: "top center",
                 backgroundRepeat: "no-repeat",

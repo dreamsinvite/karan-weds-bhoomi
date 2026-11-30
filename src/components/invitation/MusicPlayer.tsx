@@ -4,7 +4,7 @@ import { useEffect, useRef, useState, useCallback, useImperativeHandle, forwardR
 import { motion, AnimatePresence } from "framer-motion";
 import { Music, Music2 } from "lucide-react";
 
-const MUSIC_URL = "https://q7pv2gthbvkjs86k.public.blob.vercel-storage.com/templates/wedding/karan-weds-bhoomi/RadhaNeShyam.mp3";
+const MUSIC_URL = "https://media.dreamsinvite.com/client/templates/wedding/karan-weds-bhoomi/RadhaNeShyam.mp3";
 
 export interface MusicPlayerHandle {
   playMusic: () => void;

@@ -21,7 +21,7 @@ export function Hero({
         <video
           src={
             videoSrc ||
-            "https://q7pv2gthbvkjs86k.public.blob.vercel-storage.com/templates/wedding/karan-weds-bhoomi/karan-weds-bhoomi-hero__1_.mp4"
+            "https://media.dreamsinvite.com/client/templates/wedding/karan-weds-bhoomi/karan-weds-bhoomi-hero__1_.mp4"
           }
           autoPlay
           loop
