@@ -34,6 +34,8 @@ export default function ItineraryMain() {
   }, []);
 
   useEffect(() => {
+    if (!mounted || !footerRef.current) return;
+
     setShowScrollDown(true);
 
     const observer = new IntersectionObserver(
@@ -44,12 +46,10 @@ export default function ItineraryMain() {
       { threshold: 0.08 }
     );
 
-    if (footerRef.current) {
-      observer.observe(footerRef.current);
-    }
+    observer.observe(footerRef.current);
 
     return () => observer.disconnect();
-  }, []);
+  }, [mounted]);
 
   const handleScrollDown = () => {
     window.scrollBy({ top: window.innerHeight * 0.8, behavior: "smooth" });
@@ -76,7 +76,7 @@ export default function ItineraryMain() {
         {mounted && (
           <div className="relative z-10 w-full">
             {/* Background Music Player */}
-            <MusicPlayer ref={musicPlayerRef} isOpened={true} />
+            <MusicPlayer ref={musicPlayerRef} isOpened={true} showToggle />
 
             {/* Sticky Scroll Down Indicator until Footer */}
             <AnimatePresence>

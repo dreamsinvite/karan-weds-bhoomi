@@ -13,10 +13,12 @@ export interface MusicPlayerHandle {
 
 interface MusicPlayerProps {
   isOpened?: boolean;
+  // Shows a tappable play/pause icon instead of running silently in the background
+  showToggle?: boolean;
 }
 
 export const MusicPlayer = forwardRef<MusicPlayerHandle, MusicPlayerProps>(
-  function MusicPlayer({ isOpened = false }: MusicPlayerProps, ref) {
+  function MusicPlayer({ isOpened = false, showToggle = false }: MusicPlayerProps, ref) {
     const [isPlaying, setIsPlaying] = useState(false);
     const [isManuallyPaused, setIsManuallyPaused] = useState(false);
     const audioRef = useRef<HTMLAudioElement | null>(null);
@@ -143,7 +145,27 @@ export const MusicPlayer = forwardRef<MusicPlayerHandle, MusicPlayerProps>(
       }
     };
 
-    // Audio plays automatically in the background; UI toggle icon is hidden as requested
-    return null;
+    if (!showToggle) {
+      // Audio plays automatically in the background; UI toggle icon is hidden as requested
+      return null;
+    }
+
+    return (
+      <AnimatePresence>
+        <motion.button
+          key="music-toggle"
+          initial={{ opacity: 0, scale: 0.8 }}
+          animate={{ opacity: 1, scale: 1 }}
+          exit={{ opacity: 0, scale: 0.8 }}
+          transition={{ duration: 0.3 }}
+          onClick={toggleMusic}
+          title={isPlaying ? "Pause music" : "Play music"}
+          aria-label={isPlaying ? "Pause music" : "Play music"}
+          className="fixed bottom-5 right-5 z-30 w-10 h-10 rounded-full bg-black/45 backdrop-blur-md flex items-center justify-center border border-white/40 text-white shadow-[0_4px_16px_rgba(0,0,0,0.35)] hover:bg-black/60 active:scale-90 transition-all"
+        >
+          {isPlaying ? <Music2 size={18} /> : <Music size={18} />}
+        </motion.button>
+      </AnimatePresence>
+    );
   }
 );
