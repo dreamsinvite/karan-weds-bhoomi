@@ -6,6 +6,7 @@ import { ChevronDown } from "lucide-react";
 import "./styles.css";
 
 import { Hero } from "./invitation/Hero";
+import { ItineraryTitle } from "./invitation/ItineraryTitle";
 import { ItinerarySchedule } from "./invitation/ItinerarySchedule";
 
 import leaf from "@/assets/leaf.png";
@@ -114,10 +115,18 @@ export default function ItineraryMain() {
               <Hero imageSrc={HERO_IMAGE} logoSrc={HERO_LOGO} hashtagSrc={HERO_HASHTAG} />
             </div>
 
-            {/* 2. Itinerary Schedule */}
+            {/* 2. Itinerary Title */}
+            <ItineraryTitle
+              backgroundImage={HERO_IMAGE}
+              coupleName="Karan & Bhoomi"
+              dateRange="17th – 19th December 2026"
+              venueLines={["Discover Resorts,", "Karjat"]}
+            />
+
+            {/* 3. Itinerary Schedule */}
             <ItinerarySchedule />
 
-            {/* 3. Elegant Footer / Closing */}
+            {/* 4. Elegant Footer / Closing */}
             <section
               ref={footerRef}
               className="relative z-10 w-full min-h-[680px] sm:min-h-[720px] flex flex-col justify-between text-center overflow-hidden"

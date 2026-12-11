@@ -96,7 +96,7 @@ const ITINERARY_DAYS: ItineraryDay[] = [
       },
       {
         title: "Band Baaja Baarat",
-        time: "6:30 p.m. onwards",
+        time: "3:30 p.m. onwards",
         venue: "Main Entrance",
         icon: "https://media.dreamsinvite.com/client/templates/wedding/karan-weds-bhoomi/baarat-icon.webp",
       },
