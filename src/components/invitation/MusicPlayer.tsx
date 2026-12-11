@@ -15,10 +15,12 @@ interface MusicPlayerProps {
   isOpened?: boolean;
   // Shows a tappable play/pause icon instead of running silently in the background
   showToggle?: boolean;
+  // Overrides the default background song
+  musicUrl?: string;
 }
 
 export const MusicPlayer = forwardRef<MusicPlayerHandle, MusicPlayerProps>(
-  function MusicPlayer({ isOpened = false, showToggle = false }: MusicPlayerProps, ref) {
+  function MusicPlayer({ isOpened = false, showToggle = false, musicUrl = MUSIC_URL }: MusicPlayerProps, ref) {
     const [isPlaying, setIsPlaying] = useState(false);
     const [isManuallyPaused, setIsManuallyPaused] = useState(false);
     const audioRef = useRef<HTMLAudioElement | null>(null);
@@ -32,7 +34,7 @@ export const MusicPlayer = forwardRef<MusicPlayerHandle, MusicPlayerProps>(
 
     const playMusic = useCallback(() => {
       if (!audioRef.current) {
-        const audio = new Audio(MUSIC_URL);
+        const audio = new Audio(musicUrl);
         audio.loop = true;
         audio.preload = "auto";
         audio.volume = 0.55;
@@ -90,7 +92,7 @@ export const MusicPlayer = forwardRef<MusicPlayerHandle, MusicPlayerProps>(
 
     useEffect(() => {
       if (!audioRef.current) {
-        const audio = new Audio(MUSIC_URL);
+        const audio = new Audio(musicUrl);
         audio.loop = true;
         audio.preload = "auto";
         audio.volume = 0.55;

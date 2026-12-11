@@ -19,6 +19,8 @@ const HERO_LOGO =
   "https://media.dreamsinvite.com/client/templates/wedding/karan-weds-bhoomi/logo.webp";
 const HERO_HASHTAG =
   "https://media.dreamsinvite.com/client/templates/wedding/karan-weds-bhoomi/hastgae.webp";
+const ITINERARY_MUSIC_URL =
+  "https://media.dreamsinvite.com/client/templates/wedding/karan-weds-bhoomi/itinerary.mp3";
 
 export default function ItineraryMain() {
   const [mounted, setMounted] = useState(false);
@@ -76,7 +78,7 @@ export default function ItineraryMain() {
         {mounted && (
           <div className="relative z-10 w-full">
             {/* Background Music Player */}
-            <MusicPlayer ref={musicPlayerRef} isOpened={true} showToggle />
+            <MusicPlayer ref={musicPlayerRef} isOpened={true} showToggle musicUrl={ITINERARY_MUSIC_URL} />
 
             {/* Sticky Scroll Down Indicator until Footer */}
             <AnimatePresence>
