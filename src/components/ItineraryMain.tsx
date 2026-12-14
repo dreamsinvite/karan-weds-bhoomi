@@ -157,27 +157,21 @@ export default function ItineraryMain() {
 
                 <div className="w-20 h-[1.5px] bg-[#C5A059]/50 mx-auto my-3" />
 
-                <div className="flex flex-col gap-3 text-[#4A2027] font-serif italic text-xs sm:text-[13px] leading-relaxed drop-shadow-[0_1px_3px_rgba(255,255,255,0.9)]">
+                <div className="flex flex-col gap-3 max-w-[260px] sm:max-w-[290px] mx-auto text-[#4A2027] font-serif italic text-xs sm:text-[13px] leading-relaxed drop-shadow-[0_1px_3px_rgba(255,255,255,0.9)]">
                   <p>
-                    The Wedding Itinerary will keep you updated about any changes in food venues and timings (if any).
-                  </p>
-                  <p>
-                    Our Wedding Team located at the reception will be happy to always assist you.
-                  </p>
-                  <p>
-                    Hope you enjoy your stay at &lsquo;Discover Resorts&rsquo;
+                    A little guide to help you plan your rest, your outfits, and your energy across the celebrations. Think of this as your heads-up for when to nap, when to dress up, and when to leave your sensible shoes by the door. Some events are lively and high-energy, while others are meant for unhurried catch-ups over good food and conversation. Dip into as much or as little as suits your mood, and jump in wherever the music pulls you.
                   </p>
                 </div>
 
                 <div
-                  className="flex flex-col items-center font-serif italic text-xl sm:text-2xl text-[#5C1D26] font-bold mt-5 drop-shadow-[0_2px_6px_rgba(255,255,255,0.9)]"
+                  className="flex flex-col items-center font-serif italic text-xl sm:text-2xl text-[#5C1D26] font-bold mt-2 drop-shadow-[0_2px_6px_rgba(255,255,255,0.9)]"
                   style={{ fontFamily: "'Playfair Display', serif" }}
                 >
                   <span>Lots of Love,</span>
                   <span>Rokhana &amp; Sundrani Family</span>
                 </div>
 
-                <p className="mt-4 text-[#4A2027] font-serif italic text-xs sm:text-[13px] leading-relaxed drop-shadow-[0_1px_3px_rgba(255,255,255,0.9)]">
+                <p className="mt-2 text-[#4A2027] font-serif italic text-xs sm:text-[13px] leading-relaxed drop-shadow-[0_1px_3px_rgba(255,255,255,0.9)]">
                   P.S. Share the love! Please use <span className="font-bold text-[#8E5B61]">#BKomeOne{"∞︎"}</span> as you post pictures on social media, we would love to see your happy faces!
                 </p>
               </motion.div>
