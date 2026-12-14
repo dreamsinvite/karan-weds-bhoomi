@@ -171,9 +171,9 @@ export default function ItineraryMain() {
                   <span>Rokhana &amp; Sundrani Family</span>
                 </div>
 
-                <p className="mt-2 text-[#4A2027] font-serif italic text-xs sm:text-[13px] leading-relaxed drop-shadow-[0_1px_3px_rgba(255,255,255,0.9)]">
+                {/* <p className="mt-2 text-[#4A2027] font-serif italic text-xs sm:text-[13px] leading-relaxed drop-shadow-[0_1px_3px_rgba(255,255,255,0.9)]">
                   P.S. Share the love! Please use <span className="font-bold text-[#8E5B61]">#BKomeOne{"∞︎"}</span> as you post pictures on social media, we would love to see your happy faces!
-                </p>
+                </p> */}
               </motion.div>
 
               {/* Bottom Details Pill */}
