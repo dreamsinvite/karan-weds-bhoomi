@@ -168,7 +168,7 @@ export default function ItineraryMain() {
                   style={{ fontFamily: "'Playfair Display', serif" }}
                 >
                   <span>Lots of Love,</span>
-                  <span>Rokhana &amp; Sundrani Family</span>
+                  <span>Sundrani &amp; Rokhana Family</span>
                 </div>
 
                 {/* <p className="mt-2 text-[#4A2027] font-serif italic text-xs sm:text-[13px] leading-relaxed drop-shadow-[0_1px_3px_rgba(255,255,255,0.9)]">
