@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     siteName: "Karan & Bhoomi Wedding Invitation",
     images: [
       {
-        url: "https://media.dreamsinvite.com/client/templates/wedding/karan-weds-bhoomi/k-b-p.png",
+        url: "https://media.dreamsinvite.com/client/templates/wedding/karan-weds-bhoomi/karan-itenairy-og.webp",
         width: 1200,
         height: 630,
         alt: "Karan & Bhoomi Wedding Itinerary",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Karan & Bhoomi - Itinerary | #BKomeOne∞",
     description: "Wedding Itinerary of Karan Sundrani & Bhoomi Rokhana at Discover Resorts, Karjat.",
-    images: ["https://media.dreamsinvite.com/client/templates/wedding/karan-weds-bhoomi/k-b-p.png"],
+    images: ["https://media.dreamsinvite.com/client/templates/wedding/karan-weds-bhoomi/karan-itenairy-og.webp"],
   },
 };
 
