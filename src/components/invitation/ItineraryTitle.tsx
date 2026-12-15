@@ -35,6 +35,13 @@ export function ItineraryTitle({ backgroundImage, coupleName, dateRange, venueLi
         transition={{ duration: 1.0, ease: "easeOut" }}
         className="relative z-10 w-full max-w-[340px] mx-auto px-6 flex flex-col items-center text-center -mt-28 sm:-mt-36"
       >
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src="/templates/wedding/karan-weds-bhoomi/ganesh-transparent.png"
+          alt="Lord Ganesha"
+          className="w-10 h-10 sm:w-12 sm:h-12 object-contain drop-shadow-[0_2px_6px_rgba(255,255,255,0.9)] mb-2"
+        />
+
         <h2
           className="font-display italic text-3xl sm:text-4xl font-bold text-[#5C1D26] drop-shadow-[0_2px_6px_rgba(255,255,255,0.9)]"
           style={{ fontFamily: "'Playfair Display', serif" }}
