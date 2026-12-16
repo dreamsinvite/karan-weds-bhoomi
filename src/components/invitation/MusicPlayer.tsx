@@ -23,6 +23,7 @@ export const MusicPlayer = forwardRef<MusicPlayerHandle, MusicPlayerProps>(
   function MusicPlayer({ isOpened = false, showToggle = false, musicUrl = MUSIC_URL }: MusicPlayerProps, ref) {
     const [isPlaying, setIsPlaying] = useState(false);
     const [isManuallyPaused, setIsManuallyPaused] = useState(false);
+    const [hasEverPlayed, setHasEverPlayed] = useState(false);
     const audioRef = useRef<HTMLAudioElement | null>(null);
     const playAttemptRef = useRef<NodeJS.Timeout | null>(null);
     const wasPlayingBeforeHide = useRef(false);
@@ -30,6 +31,7 @@ export const MusicPlayer = forwardRef<MusicPlayerHandle, MusicPlayerProps>(
 
     useEffect(() => {
       isPlayingRef.current = isPlaying;
+      if (isPlaying) setHasEverPlayed(true);
     }, [isPlaying]);
 
     const playMusic = useCallback(() => {
@@ -153,21 +155,44 @@ export const MusicPlayer = forwardRef<MusicPlayerHandle, MusicPlayerProps>(
     }
 
     return (
-      <AnimatePresence>
+      <div className="fixed bottom-5 right-5 z-30 flex flex-col items-center gap-2">
+        <AnimatePresence>
+          {!hasEverPlayed && (
+            <motion.div
+              key="music-hint"
+              initial={{ opacity: 0, y: 8, scale: 0.9 }}
+              animate={{ opacity: 1, y: 0, scale: 1 }}
+              exit={{ opacity: 0, y: 8, scale: 0.9 }}
+              transition={{ duration: 0.4 }}
+              className="flex items-center gap-1.5 pl-3 pr-2.5 py-2 rounded-full bg-white/95 border border-[#B76E79]/30 shadow-[0_4px_16px_rgba(0,0,0,0.15)] pointer-events-none whitespace-nowrap"
+            >
+              <span className="text-[11px] font-semibold text-[#8E5B61] whitespace-nowrap">
+                Tap for music
+              </span>
+              <motion.span
+                animate={{ scale: [1, 1.25, 1] }}
+                transition={{ repeat: Infinity, duration: 1.4, ease: "easeInOut" }}
+                className="text-[#B76E79] flex items-center"
+              >
+                <Music2 size={13} />
+              </motion.span>
+            </motion.div>
+          )}
+        </AnimatePresence>
+
         <motion.button
           key="music-toggle"
           initial={{ opacity: 0, scale: 0.8 }}
           animate={{ opacity: 1, scale: 1 }}
-          exit={{ opacity: 0, scale: 0.8 }}
           transition={{ duration: 0.3 }}
           onClick={toggleMusic}
           title={isPlaying ? "Pause music" : "Play music"}
           aria-label={isPlaying ? "Pause music" : "Play music"}
-          className="fixed bottom-5 right-5 z-30 w-10 h-10 rounded-full bg-black/45 backdrop-blur-md flex items-center justify-center border border-white/40 text-white shadow-[0_4px_16px_rgba(0,0,0,0.35)] hover:bg-black/60 active:scale-90 transition-all"
+          className="w-10 h-10 shrink-0 rounded-full bg-black/45 backdrop-blur-md flex items-center justify-center border border-white/40 text-white shadow-[0_4px_16px_rgba(0,0,0,0.35)] hover:bg-black/60 active:scale-90 transition-all"
         >
           {isPlaying ? <Music2 size={18} /> : <Music size={18} />}
         </motion.button>
-      </AnimatePresence>
+      </div>
     );
   }
 );
